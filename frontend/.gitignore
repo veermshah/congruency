@@ -39,3 +39,7 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# DocuSign JWT private key and other key files (keep them local)
+*.key
+*.pem
