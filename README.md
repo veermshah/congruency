@@ -13,6 +13,6 @@ I built it after running into the same problem as a freelance developer: contrac
 
 ## DocuSign key
 
-The DocuSign scripts in `frontend/app/protected/docusign/` read an RSA private key from a local `private.key` file. Generate your own key pair for your DocuSign integration and save it there. Key files are gitignored, so never commit one.
+The DocuSign scripts in `frontend/app/protected/docusign/` read an RSA private key from a local `private.key` file. Generate your own key pair for your DocuSign integration and save it there. Key files are gitignored, so never commit one. Set `DOCUSIGN_INTEGRATION_KEY` and `DOCUSIGN_USER_ID` in `frontend/.env.local` (see `frontend/.env.example`). Plain Node doesn't load that file, so run the scripts from `frontend/` with `node --env-file=.env.local app/protected/docusign/testing.js` (Node 20.6+).
 
 [Devpost](https://devpost.com/software/congruency) · [Demo video](https://www.youtube.com/watch?v=DhgdXfpTxos)

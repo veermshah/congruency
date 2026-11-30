@@ -15,7 +15,7 @@ app.use(session({
 }));
 
 const config = {
-    integrationKey: '67492a15-3a18-4392-a49f-e13c672aeab5',
+    integrationKey: process.env.DOCUSIGN_INTEGRATION_KEY,
     secretKey: PRIVATE_KEY_PATH,
     redirectUri: 'http://localhost:3001/docusign/callback',
     authServer: 'account-d.docusign.com' // Use account.docusign.com for production
