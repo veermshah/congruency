@@ -3,8 +3,8 @@ const path = require("path");
 const docusign = require("docusign-esign");
 
 // Configuration
-const DOCUSIGN_INTEGRATION_KEY = "67492a15-3a18-4392-a49f-e13c672aeab5";
-const USER_ID = "180ec9a5-a684-4cb5-b51c-6c0cb0f8e696";
+const DOCUSIGN_INTEGRATION_KEY = process.env.DOCUSIGN_INTEGRATION_KEY;
+const USER_ID = process.env.DOCUSIGN_USER_ID;
 const ACCOUNT_ID = "e4a33e8c-95ce-4f85-b07c-be1628f27be2";
 const BASE_PATH = "https://demo.docusign.net/restapi";
 const PRIVATE_KEY_PATH = path.resolve("private.key");
